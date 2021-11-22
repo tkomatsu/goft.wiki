@@ -1,4 +1,5 @@
-Write to `~/.zshrc`.
+Append them to `~/.zshrc` or `~/.bashrc`.
+You can use `ftbrowse` and `ftclone`.
 ```sh
 function ftbrowse() {
   if [ -z $1 ]; then
