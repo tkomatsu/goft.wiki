@@ -1,1 +1,24 @@
 Welcome to the goft wiki!
+
+## Installation
+Install with source if you want to use development version.
+
+New features are available in the development version of goft.
+
+You need to install [go](https://golang.org/doc/install) first, then install goft using this command:
+
+```sh
+git clone https://github.com/tkomatsu/goft goft && cd $_
+make install
+```
+
+## Configration
+After installation, configue the setting.
+
+Config file is `~/.config/goft/config.yml`.
+
+Set `client_id`, `client_secret` and `redirect_uri`.
+
+Before set them, create new app in [intra](https://profile.intra.42.fr/oauth/applications/new).
+
+I recommend you set redirect URI to `http://localhost:4200`.
