@@ -1,9 +1,9 @@
 Welcome to the goft wiki!
 
 ## Installation
-Install with source if you want to use development version.
+Install with source if you want to use my development version.
 
-New features are available in the development version of goft.
+New features are available in only my development version.
 
 You need to install [go](https://golang.org/doc/install) first, then install goft using this command:
 
