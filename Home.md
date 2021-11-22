@@ -1,5 +1,6 @@
 Welcome to the goft wiki!
 
+![demo image](https://github.com/tkomatsu/goft/wiki/images/demo.png "Demo")
 ## Installation
 Install with source if you want to use my development version.
 
