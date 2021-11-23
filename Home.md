@@ -18,8 +18,6 @@ After installation, configue the setting.
 
 Config file is `~/.config/goft/config.yml`.
 
-Set `client_id`, `client_secret` and `redirect_uri`.
+Set `client_id`, `client_secret`.
 
 Before set them, create new app for goft in [intra](https://profile.intra.42.fr/oauth/applications/new).
-
-I recommend you set redirect URI to `http://localhost:4200`.
