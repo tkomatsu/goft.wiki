@@ -5,6 +5,7 @@ goft browse <project slug>
 ```
 ### Example
 ```
+$ goft repo list -q
 old-cpp-module-00
 ft_containers
 ft_communication_v2
